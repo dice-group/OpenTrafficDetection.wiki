@@ -167,3 +167,9 @@ Hopefully, your build was successful. Now to complete, install all the generated
 ```
 sudo make install
 sudo apt-get update
+
+
+Now it is time to check your installation in Python 3.
+
+If everything was done correctly, you should see the following output:
+<img src="https://qengineering.eu/images/OpenCV_4_4_0.webp" alt="pic1" border="0">
