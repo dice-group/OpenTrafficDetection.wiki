@@ -167,6 +167,7 @@ Hopefully, your build was successful. Now to complete, install all the generated
 ```
 sudo make install
 sudo apt-get update
+```
 
 
 Now it is time to check your installation in Python 3.
