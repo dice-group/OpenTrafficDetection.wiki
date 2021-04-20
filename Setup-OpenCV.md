@@ -111,35 +111,11 @@ To make it easy, you can build with cmake-gui
 Then run cmake (or cmake-gui) with the following options:
 
 ```
-cmake -D CMAKE_BUILD_TYPE=RELEASE \
-        -D CMAKE_INSTALL_PREFIX=/usr/local \
-        -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
-        -D BUILD_TIFF=ON \
-        -D WITH_FFMPEG=ON \
-        -D WITH_GSTREAMER=ON \
-        -D WITH_TBB=ON \
-        -D BUILD_TBB=ON \
-        -D WITH_EIGEN=ON \
-        -D WITH_V4L=ON \
-        -D WITH_LIBV4L=ON \
-        -D WITH_VTK=OFF \
-        -D WITH_QT=OFF \
-        -D WITH_OPENGL=ON \
-        -D OPENCV_ENABLE_NONFREE=ON \
-        -D INSTALL_C_EXAMPLES=OFF \
-        -D INSTALL_PYTHON_EXAMPLES=OFF \
-        -D BUILD_NEW_PYTHON_SUPPORT=ON \
-        -D OPENCV_GENERATE_PKGCONFIG=ON \
-        -D BUILD_TESTS=OFF \
-        -D OPENCV_DNN_CUDA=ON \
-        -D ENABLE_FAST_MATH=ON \
-        -D CUDA_FAST_MATH=ON \
-        -D CUDA_ARCH_BIN=7.5 \
-        -D WITH_CUBLAS=ON \
-        -D WITH_CUDNN=ON \
-        -D CUDNN_LIBRARY=/usr/local/cuda/lib64/libcudnn.so.8.0.3 \
-        -D CUDNN_INCLUDE_DIR=/usr/local/cuda/include  \ 
-        -D BUILD_EXAMPLES=OFF ..
+cd opencv/
+mkdir build
+cd build
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_C_COMPILER=/usr/bin/gcc-9 -D CMAKE_INSTALL_PREFIX=/usr/local -D INSTALL_PYTHON_EXAMPLES=ON -D INSTALL_C_EXAMPLES=OFF -D WITH_TBB=ON -D WITH_CUDA=ON -D CUDA_ARCH_BIN=XX -D OPENCV_DNN_CUDA=ON -D BUILD_opencv_cudacodec=OFF -D ENABLE_FAST_MATH=1 -D CUDA_FAST_MATH=1 -D WITH_CUBLAS=1 -D WITH_V4L=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D WITH_GSTREAMER=ON -D OPENCV_GENERATE_PKGCONFIG=ON -D OPENCV_ENABLE_NONFREE=ON -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules -D BUILD_EXAMPLES=ON ..
+
 ```
 
 The **CUDA_ARCH_BIN** parameter refers to the compute capability of your GPU
