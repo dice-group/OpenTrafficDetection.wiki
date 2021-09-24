@@ -2,11 +2,10 @@
 
 To install all the Jetson dependencies, you gonna need a Host PC with ubuntu 18.04 or higher installed.
 All the setup (Cuda, Cudnn and drivers) will be done automatically by the SDK manager.
-You can download on the following link:
-https://developer.nvidia.com/nvidia-sdk-manager
-A Nvidia account is required. 
 
-1 - Download the SDK Manager on the Host PC.
+1 - Download the SDK Manager on the Host PC.  
+https://developer.nvidia.com/nvidia-sdk-manager  
+A Nvidia account is required. 
 
 2 - If your ubuntu version is 20.04, open the file /etc/os-release and change the VERSION_ID to 18.04
 
