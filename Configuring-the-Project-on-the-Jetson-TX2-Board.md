@@ -29,4 +29,4 @@ The SDK manager will require a valid user and password from the OS installed on 
 
 6 - After everything is finished, execute the [install_opencv_jetson_tx2.sh](https://github.com/dice-group/VEP/blob/master/install_opencv_jetson_tx2.sh) to build opencv with Cuda and Cudnn for the TX2 board.
 
-7 - Next you will have to install the camera drivers following the steps on [Camera Drivers Installation](https://github.com/dice-group/OpenTrafficDetection/wiki/Install-Camera-Drivers-on-the-Jetson-Board).
+7 - Next you will have to install the camera drivers and fine-tune the camera properties following the steps on [Installation of Camera Drivers on the Jetson Board and fine tuning of camera](https://github.com/dice-group/OpenTrafficDetection/wiki/Installation-of-Camera-Drivers-on-the-Jetson-Board-and-fine-tuning-of-camera).
